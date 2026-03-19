@@ -1,0 +1,117 @@
+.auth-page-container {
+  min-height: calc(100vh - 120px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-primary);
+  padding: 4rem 1rem;
+}
+
+.auth-form-wrapper {
+  width: 100%;
+  max-width: 480px; /* Slightly wider for registration forms */
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.auth-header {
+  text-align: center;
+}
+
+.auth-header h2 {
+  font-size: 2.25rem;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+
+.auth-header p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+/* Card overrides */
+:host ::ng-deep .auth-card-surface {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-light) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-lg) !important;
+}
+
+:host ::ng-deep .auth-card-surface .p-card-body {
+  padding: 3rem 2.5rem !important;
+}
+
+.modern-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.modern-label {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Input Overrides */
+:host ::ng-deep .p-inputtext {
+  background-color: var(--bg-alt) !important;
+  border: 1px solid var(--border-light) !important;
+}
+
+/* Password Fixes */
+:host ::ng-deep .password-field-full,
+:host ::ng-deep .password-field-full .p-password,
+:host ::ng-deep .password-field-full .p-inputtext {
+  width: 100% !important;
+}
+
+:host ::ng-deep .modern-btn-full {
+  width: 100%;
+  padding: 1rem !important;
+  font-size: 1rem !important;
+  box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.2) !important;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.text-primary-blue {
+  color: var(--accent-primary);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.text-primary-blue:hover {
+  text-decoration: underline;
+}
+
+/* Utility classes */
+.text-slate-400 {
+  color: var(--text-light) !important;
+}
+.font-semibold {
+  font-weight: 600;
+}
+.mt-4 {
+  margin-top: 1rem;
+}
+.m-0 {
+  margin: 0;
+}

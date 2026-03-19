@@ -1,0 +1,184 @@
+.auth-page-container {
+  min-height: calc(100vh - 120px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-primary);
+  padding: 4rem 1rem;
+}
+
+.auth-form-wrapper {
+  width: 100%;
+  max-width: 520px; /* Wider for detailed vendor info */
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.auth-header {
+  text-align: center;
+}
+
+.auth-header h2 {
+  font-size: 2.25rem;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+
+.auth-header p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+/* Card overrides */
+:host ::ng-deep .auth-card-surface {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-light) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-lg) !important;
+}
+
+:host ::ng-deep .auth-card-surface .p-card-body {
+  padding: 3rem 2.5rem !important;
+}
+
+.modern-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.75rem;
+}
+
+@media (max-width: 600px) {
+  .modern-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.modern-label {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Single column elements in grid */
+.full-width-form-field {
+  grid-column: 1 / -1;
+}
+
+/* Input Overrides */
+:host ::ng-deep .p-inputtext {
+  background-color: var(--bg-alt) !important;
+  border: 1px solid var(--border-light) !important;
+}
+
+/* Password Fixes */
+:host ::ng-deep .password-field-full,
+:host ::ng-deep .password-field-full .p-password,
+:host ::ng-deep .password-field-full .p-inputtext {
+  width: 100% !important;
+}
+
+:host ::ng-deep .modern-btn-full {
+  width: 100%;
+  padding: 1rem !important;
+  font-size: 1rem !important;
+  box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.2) !important;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  grid-column: 1 / -1;
+}
+
+.text-primary-blue {
+  color: var(--accent-primary);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.text-primary-blue:hover {
+  text-decoration: underline;
+}
+
+/* Utility classes */
+.text-slate-400 {
+  color: var(--text-light) !important;
+}
+.font-semibold {
+  font-weight: 600;
+}
+.mt-4 {
+  margin-top: 1rem;
+}
+.m-0 {
+  margin: 0;
+}
+
+
+/* --- Error Message Styling --- */
+
+/* Makes the small error text look professional */
+.text-red-500 {
+  color: #ef4444; /* Modern Red */
+  font-size: 0.825rem;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Helper to ensure the error stays on its own line */
+.block {
+  display: block;
+}
+
+.mt-1 {
+  margin-top: 0.25rem;
+}
+
+/* --- PrimeNG Validation Overrides --- */
+
+/* Changes the border to red when Angular detects an error */
+.ng-invalid.ng-dirty,
+.ng-invalid.ng-touched {
+  border-color: #ef4444 !important;
+}
+
+/* Highlight the icon inside InputGroup when error exists */
+.form-group p-inputGroup .pi.text-red-500 {
+  color: #ef4444 !important;
+}
+
+/* Focus state for invalid inputs to keep them red */
+.modern-input.ng-invalid:focus {
+  box-shadow: 0 0 0 0.2rem rgba(239, 68, 68, 0.25) !important;
+  border-color: #ef4444 !important;
+}
+
+/* --- Smooth Animation for Errors --- */
+small.text-red-500 {
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

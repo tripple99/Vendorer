@@ -1,0 +1,47 @@
+<div class="auth-page-container">
+  <div class="auth-form-wrapper">
+    <!-- Clean, distinct header logic -->
+    <div class="auth-header">
+      <h2>Welcome Back</h2>
+      <p>Log in to your account</p>
+    </div>
+
+    <!-- The p-card should act as our clean white surface -->
+    <p-card styleClass="auth-card-surface">
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="modern-form">
+
+        <div class="form-group">
+          <label htmlFor="email" class="modern-label">Email Address</label>
+          <p-inputGroup>
+            <p-inputGroupAddon>
+              <i class="pi pi-envelope text-slate-400"></i>
+            </p-inputGroupAddon>
+            <input pInputText id="email" formControlName="email" placeholder="you@example.com" class="modern-input" />
+          </p-inputGroup>
+        </div>
+
+        <div class="form-group">
+          <div class="label-row flex justify-content-between align-items-center">
+             <label htmlFor="password" class="modern-label m-0">Password</label>
+             <a href="#" class="forgot-link">Forgot Password?</a>
+          </div>
+          <p-password
+            id="password"
+            formControlName="password"
+            [toggleMask]="true"
+            [feedback]="true"
+            placeholder="••••••••"
+            styleClass="password-field-full"
+            [inputStyle]="{'width':'100%'}">
+          </p-password>
+        </div>
+
+        <p-button label="Sign In" type="submit" [disabled]="loginForm.invalid" styleClass="modern-btn-full mt-4"></p-button>
+
+        <div class="auth-footer">
+          <p>Don't have an account? <a routerLink="/auth/registered" class="text-primary-blue font-semibold">Sign Up</a></p>
+        </div>
+      </form>
+    </p-card>
+  </div>
+</div>

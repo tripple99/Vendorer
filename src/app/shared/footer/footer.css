@@ -1,0 +1,122 @@
+/* Container & Background */
+.footer-container {
+    background-color: var(--bg-primary); /* Changed to White */
+    color: var(--text-secondary);
+    padding: 5rem 2rem;
+    font-family: var(--font-family);
+    border-top: 1px solid var(--border-light);
+}
+
+/* Grid Layout */
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4rem;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-column {
+    flex: 1 1 250px;
+}
+
+/* Brand Column */
+.brand-column {
+    flex: 2 1 350px;
+}
+
+/* Typography & Icons */
+.brand-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.brand-icon {
+    font-size: 1.75rem;
+    color: var(--accent-primary);
+}
+
+.brand-name {
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    letter-spacing: -0.03em;
+}
+
+.brand-desc {
+    line-height: 1.7;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    max-width: 320px;
+}
+
+.column-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+/* Links List */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 1.25rem;
+}
+
+.footer-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    color: var(--accent-primary);
+    padding-left: 4px; /* Subtle interaction */
+}
+
+/* Contact Items */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.contact-item i {
+    color: var(--text-light); /* Softer icon color */
+    font-size: 1rem;
+}
+
+/* Copyright Section */
+.footer-copyright {
+    border-top: 1px solid var(--border-light);
+    margin-top: 5rem;
+    padding-top: 2.5rem;
+    text-align: center;
+    color: var(--text-light);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    gap: 2rem;
+  .brand-column {
+    padding-right: 0;
+  }
+}

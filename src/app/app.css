@@ -1,0 +1,8 @@
+/* Correct Import Syntax */
+@import 'primeicons/primeicons.css';
+@import 'primeflex/primeflex.css';
+
+/* Component Scoped Styles */
+.main-wrapper {
+  min-height: 80vh;
+}

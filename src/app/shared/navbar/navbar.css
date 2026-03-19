@@ -1,0 +1,159 @@
+.navbar-container {
+  width: 100%;
+  font-family: 'Inter', 'Roboto', sans-serif;
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+}
+.nav{
+  padding:1.3rem;
+  margin:0 0 2rem 0;
+}
+
+/* Utility Bar */
+.utility-bar {
+  background-color: #1a1a1a;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 4rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.utility-left,
+.utility-right {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.utility-item {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  opacity: 0.8;
+}
+
+.utility-item:hover {
+  opacity: 1;
+}
+
+.utility-item i {
+  font-size: 0.6rem;
+}
+
+.promo-msg {
+  border-left: 1px solid #333;
+  padding-left: 1.5rem;
+  margin-left: 0.5rem;
+}
+
+/* Main Header */
+.main-header {
+  background-color: #1a1a1a;
+  padding: 1.25rem 4rem;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.brand-link {
+  text-decoration: none;
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.brand-text {
+  color: #fff;
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.brand-tag {
+  color: #fca311;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background-color: #fff;
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+  margin-left: 4px;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  opacity: 0.9;
+}
+
+.nav-links a.active {
+  color: #fca311;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+}
+
+.nav-links i {
+  font-size: 0.7rem;
+}
+
+/* Search Box */
+.header-search {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.search-box {
+  display: flex;
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0.6rem 1rem;
+  font-size: 0.85rem;
+}
+
+.search-btn {
+  background-color: #fff;
+  border: none;
+  padding: 0 1rem;
+  cursor: pointer;
+  color: #666;
+}
+
+/* Mobile */
+@media screen and (max-width: 1024px) {
+  .utility-bar,
+  .main-header {
+    padding: 0.5rem 1.5rem;
+  }
+  .nav-links {
+    display: none;
+  }
+  .main-header {
+    justify-content: space-between;
+  }
+}

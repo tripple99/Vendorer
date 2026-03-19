@@ -1,0 +1,39 @@
+<div class="navbar-wrapper">
+    <!-- Top Utility Strip -->
+    <!-- <div class="top-strip">
+        <div class="top-strip-content">
+            <span class="utility-link">Language: EN</span>
+            <span class="utility-link">Currency: USD</span>
+        </div>
+    </div> -->
+
+    <!-- Main Navbar -->
+    <div class="navbar-card">
+        <p-menubar class="nav" [model]="items">
+            <!-- Left/Logo area: Absolute centered via CSS for desktop -->
+            <ng-template pTemplate="start">
+                <a class="brand-container" href="/">
+                    <i class="pi pi-briefcase brand-icon"></i>
+                    <span class="brand-name">VendorHub</span>
+                </a>
+            </ng-template>
+
+            <!-- Right area: Search & Avatar -->
+            <ng-template pTemplate="end">
+                <div class="nav-actions">
+                    <div class="search-wrapper">
+                        <input type="text" pInputText placeholder="Search..." class="search-input pill-search" />
+                        <i class="pi pi-search search-icon"></i>
+                    </div>
+
+                    <!-- <p-avatar
+                        image="https://primefaces.org/cdn/primeng/images/demo/avatar/amyelsner.png"
+                        shape="circle"
+                        styleClass="user-avatar"
+                        size="large">
+                    </p-avatar> -->
+                </div>
+            </ng-template>
+        </p-menubar>
+    </div>
+</div>

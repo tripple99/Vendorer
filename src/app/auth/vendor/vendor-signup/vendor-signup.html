@@ -1,0 +1,110 @@
+<p-toast></p-toast>
+<div class="auth-page-container">
+  <div class="auth-form-wrapper">
+    <div class="auth-header">
+      <h2>Become a Vendor</h2>
+      <p>Start selling your products globally</p>
+    </div>
+
+    <p-card styleClass="auth-card-surface">
+      <form [formGroup]="vendorForm" (ngSubmit)="onSubmit()" class="modern-form">
+
+        <div class="form-group">
+          <label htmlFor="storeName" class="modern-label">Store Name</label>
+          <p-inputGroup>
+            <p-inputGroupAddon>
+              <i class="pi pi-shopping-bag" [ngClass]="{'text-red-500': vendorForm.get('storeName')?.invalid && vendorForm.get('storeName')?.touched}"></i>
+            </p-inputGroupAddon>
+            <input pInputText id="storeName" formControlName="storeName" placeholder="e.g. Best Electronics"
+                   class="modern-input" [ngClass]="{'ng-invalid ng-dirty': vendorForm.get('storeName')?.invalid && vendorForm.get('storeName')?.touched}" />
+          </p-inputGroup>
+          <small class="text-red-500 block mt-1" *ngIf="vendorForm.get('storeName')?.invalid && vendorForm.get('storeName')?.touched">
+            Store name is required.
+          </small>
+        </div>
+
+        <div class="form-group">
+          <label htmlFor="email" class="modern-label">Email Address</label>
+          <p-inputGroup>
+            <p-inputGroupAddon>
+              <i class="pi pi-envelope" [ngClass]="{'text-red-500': vendorForm.get('email')?.invalid && vendorForm.get('email')?.touched}"></i>
+            </p-inputGroupAddon>
+            <input pInputText id="email" formControlName="email" placeholder="you@example.com"
+                   class="modern-input" [ngClass]="{'ng-invalid ng-dirty': vendorForm.get('email')?.invalid && vendorForm.get('email')?.touched}" />
+          </p-inputGroup>
+          <small class="text-red-500 block mt-1" *ngIf="vendorForm.get('email')?.invalid && vendorForm.get('email')?.touched">
+            <span *ngIf="vendorForm.get('email')?.errors?.['required']">Email is required.</span>
+            <span *ngIf="vendorForm.get('email')?.errors?.['email']">Enter a valid email address.</span>
+          </small>
+        </div>
+
+        <div class="form-group password-field-wrapper">
+          <label htmlFor="password" class="modern-label">Password</label>
+          <p-password
+            id="password"
+            formControlName="password"
+            [toggleMask]="true"
+            [feedback]="true"
+            placeholder="••••••••"
+            styleClass="password-field-full"
+            [inputStyle]="{'width':'100%'}"
+            [ngClass]="{'ng-invalid ng-dirty': vendorForm.get('password')?.invalid && vendorForm.get('password')?.touched}">
+          </p-password>
+          <small class="text-red-500 block mt-1" *ngIf="vendorForm.get('password')?.invalid && vendorForm.get('password')?.touched">
+            Password must be 8-16 characters (alphanumeric).
+          </small>
+        </div>
+
+        <div class="form-group">
+          <label htmlFor="phoneNumber" class="modern-label">Phone Number</label>
+          <p-inputGroup>
+            <p-inputGroupAddon>
+              <i class="pi pi-phone" [ngClass]="{'text-red-500': vendorForm.get('phoneNumber')?.invalid && vendorForm.get('phoneNumber')?.touched}"></i>
+            </p-inputGroupAddon>
+            <input pInputText id="phoneNumber" formControlName="phoneNumber" placeholder="08012345678"
+                   class="modern-input" [ngClass]="{'ng-invalid ng-dirty': vendorForm.get('phoneNumber')?.invalid && vendorForm.get('phoneNumber')?.touched}" />
+          </p-inputGroup>
+          <small class="text-red-500 block mt-1" *ngIf="vendorForm.get('phoneNumber')?.invalid && vendorForm.get('phoneNumber')?.touched">
+            Enter a valid 11-digit phone number.
+          </small>
+        </div>
+
+        <div class="form-group full-width-form-field">
+          <label htmlFor="address" class="modern-label">Store Address</label>
+          <p-inputGroup>
+            <p-inputGroupAddon>
+              <i class="pi pi-map-marker" [ngClass]="{'text-red-500': vendorForm.get('address')?.invalid && vendorForm.get('address')?.touched}"></i>
+            </p-inputGroupAddon>
+            <input pInputText id="address" formControlName="address" placeholder="12 Market St, Lagos"
+                   class="modern-input" [ngClass]="{'ng-invalid ng-dirty': vendorForm.get('address')?.invalid && vendorForm.get('address')?.touched}" />
+          </p-inputGroup>
+          <small class="text-red-500 block mt-1" *ngIf="vendorForm.get('address')?.invalid && vendorForm.get('address')?.touched">
+            Address is required.
+          </small>
+        </div>
+
+        <div class="form-group full-width-form-field">
+          <label htmlFor="nin" class="modern-label">NIN (National ID)</label>
+          <p-inputGroup>
+            <p-inputGroupAddon>
+              <i class="pi pi-id-card" [ngClass]="{'text-red-500': vendorForm.get('nin')?.invalid && vendorForm.get('nin')?.touched}"></i>
+            </p-inputGroupAddon>
+            <input pInputText id="nin" formControlName="nin" placeholder="Enter your NIN"
+                   class="modern-input" [ngClass]="{'ng-invalid ng-dirty': vendorForm.get('nin')?.invalid && vendorForm.get('nin')?.touched}" />
+          </p-inputGroup>
+          <small class="text-red-500 block mt-1" *ngIf="vendorForm.get('nin')?.invalid && vendorForm.get('nin')?.touched">
+            NIN must be exactly 11 digits.
+          </small>
+        </div>
+
+        <div class="full-width-form-field">
+          <p-button label="Submit Registration" type="submit" [loading]="loading" styleClass="modern-btn-full mt-4"></p-button>
+        </div>
+
+        <div class="auth-footer">
+          <p>Already a registered vendor? <a routerLink="/login" class="text-primary-blue font-semibold">Log in</a></p>
+        </div>
+      </form>
+    </p-card>
+  </div>
+</div>

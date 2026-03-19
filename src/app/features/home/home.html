@@ -1,0 +1,89 @@
+<div class="home-container">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">Galaxy S13+ Ultra.</h1>
+      <p class="hero-subtitle">Supercharged for pros.</p>
+      <p class="hero-price">$999.00</p>
+      <p class="hero-financing">From $999.00 or $41.62/mo. per month</p>
+      <div class="hero-actions">
+        <p-button label="Buy Now" styleClass="p-button-rounded hero-btn-primary"></p-button>
+        <p-button label="Learn More" styleClass="p-button-rounded p-button-outlined hero-btn-outline"></p-button>
+      </div>
+    </div>
+    <div class="hero-image-container">
+      <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&q=80&w=1000" alt="Product Image" class="hero-image">
+    </div>
+  </section>
+
+  <!-- Category Grid -->
+  <section class="category-section">
+    <h2 class="section-title">Our Top Categories</h2>
+    <div class="category-grid">
+      <div class="category-card" *ngFor="let cat of categories">
+        <div class="category-icon-box">
+          <img [src]="cat.image" [alt]="cat.name">
+        </div>
+        <span class="category-name">{{cat.name}}</span>
+        <span class="category-count">{{cat.count}}</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bento Promotional Grid -->
+  <section class="promo-grid">
+    <div class="promo-card blue-theme">
+      <div class="promo-text">
+        <span class="promo-tag">BIG SAVING</span>
+        <h3 class="promo-title">Galaxy S13 Lite Love The Price.</h3>
+        <p class="promo-price">From $429.00</p>
+        <p-button label="Buy Now" styleClass="p-button-sm p-button-rounded"></p-button>
+      </div>
+      <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&q=80&w=400" alt="Phone" class="promo-img">
+    </div>
+
+    <div class="promo-card pink-theme">
+      <div class="promo-text">
+        <span class="promo-tag">15% OFF</span>
+        <h3 class="promo-title">Smartwatch 7 Light On Price.</h3>
+        <p class="promo-price">From $399.00</p>
+        <a href="#" class="learn-more">Learn More</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&q=80&w=400" alt="Watch" class="promo-img">
+    </div>
+
+    <div class="promo-card dark-theme">
+      <div class="promo-text">
+        <span class="promo-tag">SMART HOME</span>
+        <h3 class="promo-title">Five Bold Colors. $99 Each.</h3>
+        <p class="promo-price">From $229.00</p>
+        <p-button label="Buy Now" styleClass="p-button-sm p-button-rounded"></p-button>
+      </div>
+      <img src="https://images.unsplash.com/photo-1589492477829-5e65395b66cc?auto=format&fit=crop&q=80&w=400" alt="HomePod" class="promo-img">
+    </div>
+  </section>
+
+  <!-- Trending Products -->
+  <section class="trending-section">
+    <div class="section-header">
+      <h2 class="section-title">Our Trending Products</h2>
+      <div class="tab-links">
+        <span class="active">New Products</span>
+        <span>Best Selling</span>
+        <span>Featured Products</span>
+      </div>
+    </div>
+    <div class="product-grid">
+      <div class="product-card" *ngFor="let prod of trendingProducts">
+        <div class="product-badge" *ngIf="prod.sale">SALE</div>
+        <div class="product-image">
+          <img [src]="prod.image" [alt]="prod.name">
+        </div>
+        <div class="product-info">
+          <h4 class="product-title">{{prod.name}}</h4>
+          <p class="product-price">{{prod.price}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
